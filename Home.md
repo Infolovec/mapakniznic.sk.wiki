@@ -1,3 +1,3 @@
 * [O projekte](O-projekte-Mapa-knižníc)
-* [Ako zmeniť údaje o knižnici](Ako-zmeniť-údaje-o-knižnici)
+* [Ako pridať knižnicu alebo zmeniť údaje o knižnici](Ako-prida%C5%A5-alebo-zmeni%C5%A5-%C3%BAdaje-o-kni%C5%BEnici)
 * [Ako vložiť mapu knižnice na moju web stránku?](ako-vlozit-mapu)
