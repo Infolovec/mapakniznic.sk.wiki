@@ -7,4 +7,6 @@ Ak ste v údajoch na Mape knižníc našli chybu, môžete ju buď priamo opravi
 Ak chcete do mapy knižníc pridať novú knižnicu, použite tento formulár TODO.
 
 
+***
 
+Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [WTFPL](http://www.wtfpl.net/). Ikonky preberáme z portálu flaticon.com.
