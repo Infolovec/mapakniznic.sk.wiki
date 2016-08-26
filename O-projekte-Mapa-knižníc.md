@@ -2,10 +2,7 @@ Portál [mapakniznic.sk](http://mapakniznic.sk) vytvorilo združenie Infolovec, 
 
 Vaše postrehy o otázky nám posielajte na email TODO
 
-Ak ste v údajoch na Mape knižníc našli chybu, môžete ju buď priamo opraviť cez www.openstreetmap.org, alebo nám napíšte na email TODO.
-
-Ak chcete do mapy knižníc pridať novú knižnicu, použite tento formulár TODO.
-
+Ak ste našli v údajoch o knižnici chybu, alebo chcete pridať novú knižnicu, použite [tento postup](https://github.com/Infolovec/mapakniznic.sk/wiki/Ako-prida%C5%A5-alebo-zmeni%C5%A5-%C3%BAdaje-o-kni%C5%BEnici).
 
 ***
 
