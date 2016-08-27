@@ -2,4 +2,4 @@ Keď kliknete na detail knižnice, v adresovom riadku prehliadača sa automatick
 
 [http://mapakniznic.sk/#/univerzitna-kniznica](http://mapakniznic.sk/#/univerzitna-kniznica)
 
-Vďaka tomuto URL odkazu môžete zdieľat odkaz na knižnicu cez email alebo sociálne siete.
+Vďaka tejto URL môžete zdieľat odkaz na knižnicu cez email alebo sociálne siete.
