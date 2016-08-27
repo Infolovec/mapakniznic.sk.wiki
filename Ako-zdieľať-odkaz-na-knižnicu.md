@@ -1,4 +1,4 @@
-Keď kliknete na detail knižnice, v adresovom riadku prehliadača sa automaticky zmení URL tak, aby odkazovala na aktuálne zobrazenú knižnicu, napríklad:
+Keď kliknete na detail knižnice, v adresovom riadku prehliadača sa automaticky zmení URL tak, že odkazuje na aktuálne zobrazenú knižnicu, napríklad:
 
 [http://mapakniznic.sk/#/univerzitna-kniznica](http://mapakniznic.sk/#/univerzitna-kniznica)
 
