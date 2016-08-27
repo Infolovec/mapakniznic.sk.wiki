@@ -6,4 +6,4 @@ Ak ste našli v údajoch o knižnici chybu, alebo chcete pridať novú knižnicu
 
 ***
 
-Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [WTFPL](http://www.wtfpl.net/). Ikonky preberáme z portálu [flaticon.com](http://www.flaticon.com/).
+<sup>Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [WTFPL](http://www.wtfpl.net/). Ikonky preberáme z portálu [flaticon.com](http://www.flaticon.com/).</sup>
