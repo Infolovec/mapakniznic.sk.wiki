@@ -1,6 +1,6 @@
 ## Ako pridať novú knižnicu
 
-Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu vytvorte v databáze openstreetmap.org a emailom TODO nás upovedomte, aby sme vašu knižnicu pridali na mapakniznic.sk
+Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu vytvorte v databáze openstreetmap.org a emailom na `info@mapakniznic.sk` nás upovedomte, aby sme vašu knižnicu pridali na mapakniznic.sk
 
 Ak nemáte skúsenosti s vytváraním novej knižnice cez openstreetmap.org, vyplnte tento formulár TODO.
 
@@ -39,6 +39,6 @@ Dôvod pre zmenu (changeset comment) je dobré vyplniť v angličtine, ale môž
 
 #### 7. Vaše zmeny sú uložené
 
-Vaše zmeny sa na portáli mapakniznic.sk prejavia do desiatich minút. Ak sa vaša zmena na portáli mapakniznic.sk neprejaví, dajte nám vedieť na TODOemail.
+Vaše zmeny sa na portáli mapakniznic.sk prejavia do desiatich minút. Ak sa vaša zmena na portáli mapakniznic.sk neprejaví, dajte nám vedieť na `info@mapakniznic.sk`.
 
-Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email TODO.
+Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email `info@mapakniznic.sk`.
