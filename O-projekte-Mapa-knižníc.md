@@ -1,6 +1,6 @@
 Portál [mapakniznic.sk](http://mapakniznic.sk) vytvorilo združenie Infolovec, ktoré organizuje [Knihovnícky barcamp](http://knihovnickybarcamp.sk/). Údaje o knižniciach sú uložené v databáze [openstreetmap.org](https://www.openstreetmap.org/search?query=kniznica%2C%20bratislava#map=12/48.1430/17.1390) a sú voľne dostupné pod licenciou [ODbL](http://wiki.openstreetmap.org/wiki/Open_Database_License).
 
-Vaše postrehy o otázky nám posielajte na email TODO
+Vaše postrehy o otázky nám posielajte na email `info@mapakniznic.sk`
 
 Ak ste našli v údajoch o knižnici chybu, alebo chcete pridať novú knižnicu, použite [tento postup](https://github.com/Infolovec/mapakniznic.sk/wiki/Ako-prida%C5%A5-alebo-zmeni%C5%A5-%C3%BAdaje-o-kni%C5%BEnici).
 
