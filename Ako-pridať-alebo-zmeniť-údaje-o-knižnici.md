@@ -12,11 +12,11 @@ Ak nemáte skúsenosti s vytváraním novej knižnice cez openstreetmap.org, vyp
 
 #### 2. Budete presmerovaní na portál openstreetmap.org, kde sa vám zobrazí detail knižnice.
 
-Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, vytvorte si konto a prihláste sa.
-
 <img width="500" alt="02" src="https://cloud.githubusercontent.com/assets/225506/18056812/baf99b60-6e0d-11e6-8b87-2ffcc960e22d.png">
 
 #### 3. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit (Edit with iD - in Browser Editor)
+
+Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, najprv sa vám zobrazí login/registračná stránka, na ktorej si vytvoríte používateľské konto.
 
 <img width="500" alt="03" src="https://cloud.githubusercontent.com/assets/225506/18056813/bb03c87e-6e0d-11e6-84b3-d02df93df959.png">
 
