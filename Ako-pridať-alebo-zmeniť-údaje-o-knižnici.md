@@ -1,28 +1,44 @@
-## Ako zmeniť údaje o existujúcej knižnice
-
-1. V detaile knižnice kliknite na odkaz "Opraviť údaje" (TODO pridat screenshot).
-
-2. Budete presmerovaní na portál openstreetmap.org, kde sa vám zobrazí detail knižnice.
-
-TODO screenshot.
-
-3. Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, vytvorte si konto a prihláste sa.
-
-4. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit.
-
-TODO screenshot
-
-5. Spravte požadovanú úpravu.
-
-6. Zmeny uložte.
-
-7. Vaše zmeny sa na portáli mapakniznic.sk prejavia do desiatich minút.
-
-
-Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email TODO.
-
 ## Ako pridať novú knižnicu
 
-Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu vytvorte v databáze openstreetmap.org a emailom nás upovedomte, aby sme vašu knižnicu pridali na mapakniznic.sk
+Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu vytvorte v databáze openstreetmap.org a emailom TODO nás upovedomte, aby sme vašu knižnicu pridali na mapakniznic.sk
 
 Ak nemáte skúsenosti s editovaným údajov cez openstreetmap.org, vyplnte tento formulár TODO.
+
+## Ako zmeniť údaje o existujúcej knižnice
+
+#### 1. V detaile knižnice kliknite na tlačidlo "OpenStreetMap":
+
+<img width="500" alt="01" src="https://cloud.githubusercontent.com/assets/225506/18056811/bad05958-6e0d-11e6-9788-f395bcc82ee4.png">
+
+#### 2. Budete presmerovaní na portál openstreetmap.org, kde sa vám zobrazí detail knižnice.
+
+Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, vytvorte si konto a prihláste sa.
+
+<img width="500" alt="02" src="https://cloud.githubusercontent.com/assets/225506/18056812/baf99b60-6e0d-11e6-8b87-2ffcc960e22d.png">
+
+#### 3. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit (Edit with iD - in Browser Editor)
+
+<img width="500" alt="03" src="https://cloud.githubusercontent.com/assets/225506/18056813/bb03c87e-6e0d-11e6-84b3-d02df93df959.png">
+
+
+#### 4. Spravte požadovanú úpravu.
+
+V našom prípade opravíme preklep v názve knižnice.
+
+<img width="500" alt="04" src="https://cloud.githubusercontent.com/assets/225506/18056814/bb0bcfa6-6e0d-11e6-92c1-9951babeb267.png">
+
+#### 5. Kliknite na tlačidlo Save vpravo hore.
+
+<img width="500" alt="05" src="https://cloud.githubusercontent.com/assets/225506/18056816/bb126d34-6e0d-11e6-8b5c-d84e25efde3b.png">
+
+#### 6. Napíšte dôvod vašej zmeny a kliknite na Save dole.
+
+Dôvod pre zmenu (changeset comment) je dobré vyplniť v angličtine, ale môžete použiť aj slovenčinu.
+
+<img width="500" alt="06" src="https://cloud.githubusercontent.com/assets/225506/18056817/bb138a8e-6e0d-11e6-8e57-2f4cb6e7df94.jpg">
+
+#### 7. Vaše zmeny sú uložené
+
+A na portáli mapakniznic.sk sa prejavia do piatich minút.
+
+Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email TODO.
