@@ -39,6 +39,6 @@ Dôvod pre zmenu (changeset comment) je dobré vyplniť v angličtine, ale môž
 
 #### 7. Vaše zmeny sú uložené
 
-Vaše zmeny sa na portáli mapakniznic.sk sa prejavia do desiatich minút. Ak sa vaša zmena po uplynutí tejto doby na portáli mapakniznic.sk neprejaví, dajte nám vedieť na TODOemail.
+Vaše zmeny sa na portáli mapakniznic.sk prejavia do desiatich minút. Ak sa vaša zmena na portáli mapakniznic.sk neprejaví, dajte nám vedieť na TODOemail.
 
 Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email TODO.
