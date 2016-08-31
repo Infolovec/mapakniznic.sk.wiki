@@ -4,8 +4,7 @@ Vaše postrehy a otázky nám posielajte na email `info@mapakniznic.sk`
 
 Ak ste našli v údajoch o knižnici chybu, alebo chcete pridať novú knižnicu, použite [tento postup](https://github.com/Infolovec/mapakniznic.sk/wiki/Ako-prida%C5%A5-alebo-zmeni%C5%A5-%C3%BAdaje-o-kni%C5%BEnici).
 
+Spoločnosti WebSupport  (https://websupport.sk) ďakujeme za hosting [mapakniznic.sk](http://mapakniznic.sk)
 ***
 
 <sup>Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [WTFPL](http://www.wtfpl.net/). Ikonky preberáme z [ionicons](http://ionicons.com/) a [flaticon.com](http://www.flaticon.com/).</sup>
-
-Spoločnosti Websupport ďakujeme za hosting mapakniznic.sk
