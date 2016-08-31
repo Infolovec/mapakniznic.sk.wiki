@@ -4,7 +4,7 @@ Ak nemáte skúsenosti s vytváraním novej knižnice cez openstreetmap.org, vyp
 
 Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu môžete vytvoriť v databáze openstreetmap.org a emailom na `info@mapakniznic.sk` nás upovedomte, aby sme vašu knižnicu pridali na mapakniznic.sk
 
-## Ako zmeniť údaje o existujúcej knižnice
+## Ako zmeniť údaje o existujúcej knižnici
 
 _Tento postup je vhodný aj pre tých ktorí nemajú žiadne skúsenosti s openstreetmap.org :)_
 
