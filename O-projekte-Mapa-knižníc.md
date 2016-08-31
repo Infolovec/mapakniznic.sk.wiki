@@ -1,4 +1,4 @@
-Webovú aplikáciu [mapakniznic.sk](http://mapakniznic.sk) vytvorilo združenie Infolovec, ktoré organizuje [Knihovnícky barcamp](http://knihovnickybarcamp.sk/). Údaje o knižniciach sú uložené v databáze [openstreetmap.org](https://www.openstreetmap.org/search?query=kniznica%2C%20bratislava#map=12/48.1430/17.1390) a sú voľne dostupné pod licenciou [ODbL](http://wiki.openstreetmap.org/wiki/Open_Database_License).
+Webovú aplikáciu [mapakniznic.sk](http://mapakniznic.sk) vytvorili mladí knihovníci z Bratislavy, ktorí organizujú [Knihovnícky barcamp](http://knihovnickybarcamp.sk/). Údaje o knižniciach sú uložené v databáze [openstreetmap.org](https://www.openstreetmap.org/search?query=kniznica%2C%20bratislava#map=12/48.1430/17.1390) a sú voľne dostupné pod licenciou [ODbL](http://wiki.openstreetmap.org/wiki/Open_Database_License).
 
 Cieľom mapakniznic.sk je, aby si každý čitateľ prostredníctvom mapy našiel svoju knižnicu, bibliobox, letnú čitáreň či knižnú búdku, ktorú chce navštíviť. Prostredníctvom mapy získa základné údaje o presnej polohe knižnice, adrese, otváracích hodinách a pod.
 
