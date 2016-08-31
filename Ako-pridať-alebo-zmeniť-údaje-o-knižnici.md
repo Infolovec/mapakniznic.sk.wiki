@@ -6,6 +6,8 @@ Ak ste dostatočne skúsený používateľ openstreetmap.org, knižnicu môžete
 
 ## Ako zmeniť údaje o existujúcej knižnice
 
+_Tento postup je vhodný aj pre tých ktorí nemajú žiadne skúsenosti s openstreetmap.org :)_
+
 #### 1. V detaile knižnice kliknite na tlačidlo "OpenStreetMap":
 
 <img width="500" alt="01" src="https://cloud.githubusercontent.com/assets/225506/18056811/bad05958-6e0d-11e6-9788-f395bcc82ee4.png">
