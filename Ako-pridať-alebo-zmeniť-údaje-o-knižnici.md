@@ -16,7 +16,7 @@ _Tento postup je vhodný aj pre tých ktorí nemajú žiadne skúsenosti s opens
 
 <img width="500" alt="02" src="https://cloud.githubusercontent.com/assets/225506/18056812/baf99b60-6e0d-11e6-8b87-2ffcc960e22d.png">
 
-#### 3. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit (Edit with iD - in Browser Editor)
+#### 3. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit with iD - in Browser Editor
 
 Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, najprv sa vám zobrazí login/registračná stránka, na ktorej si vytvoríte používateľské konto.
 
