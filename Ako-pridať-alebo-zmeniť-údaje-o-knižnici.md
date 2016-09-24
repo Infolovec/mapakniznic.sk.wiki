@@ -12,9 +12,13 @@ _Tento postup je vhodný aj pre tých ktorí nemajú žiadne skúsenosti s opens
 
 <img width="500" alt="01" src="https://cloud.githubusercontent.com/assets/225506/18056811/bad05958-6e0d-11e6-9788-f395bcc82ee4.png">
 
+***
+
 #### 2. Budete presmerovaní na portál openstreetmap.org, kde sa vám zobrazí detail knižnice.
 
 <img width="500" alt="02" src="https://cloud.githubusercontent.com/assets/225506/18056812/baf99b60-6e0d-11e6-8b87-2ffcc960e22d.png">
+
+***
 
 #### 3. V detaile knižnice na portáli openstreetmap.org kliknite na tlačidlo Edit with iD - in Browser Editor
 
@@ -22,6 +26,7 @@ Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, najprv sa vám 
 
 <img width="500" alt="03" src="https://cloud.githubusercontent.com/assets/225506/18056813/bb03c87e-6e0d-11e6-84b3-d02df93df959.png">
 
+***
 
 #### 4. Spravte požadovanú úpravu.
 
@@ -31,15 +36,21 @@ V našom prípade opravíme preklep v názve knižnice.
 
 <img width="500" alt="04" src="https://cloud.githubusercontent.com/assets/225506/18056814/bb0bcfa6-6e0d-11e6-92c1-9951babeb267.png">
 
+***
+
 #### 5. Kliknite na tlačidlo Save vpravo hore.
 
 <img width="500" alt="05" src="https://cloud.githubusercontent.com/assets/225506/18056816/bb126d34-6e0d-11e6-8b5c-d84e25efde3b.png">
+
+***
 
 #### 6. Napíšte dôvod vašej zmeny a kliknite na Save dole.
 
 Dôvod pre zmenu (changeset comment) je dobré vyplniť v angličtine, ale môžete použiť aj slovenčinu.
 
 <img width="500" alt="06" src="https://cloud.githubusercontent.com/assets/225506/18056817/bb138a8e-6e0d-11e6-8e57-2f4cb6e7df94.jpg">
+
+***
 
 #### 7. Vaše zmeny sú uložené
 
