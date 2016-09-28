@@ -31,7 +31,7 @@ Takto upravenú URL adresu použite v iframe elemente v HTML kóde vašej webstr
 </iframe>
 ```
 
-
+Výšku a šírku iframe-u si prispôsobte dizajnu vašej webstránky.
 
 ***
 
