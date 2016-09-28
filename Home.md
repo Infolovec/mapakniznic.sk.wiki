@@ -4,4 +4,4 @@
 
 #### Technické odkazy
 
-* [zoznam zmien údajov o knižniciach](https://mapakniznic.sk/for_bots/changelog.txt)
+* [zoznam zmien v databáze](https://mapakniznic.sk/for_bots/changelog.txt)
