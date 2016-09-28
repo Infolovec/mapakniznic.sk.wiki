@@ -41,7 +41,6 @@ Screenshot ktorý je hore na tejto stránke ma nasledovný HTML kód:
 ```html
 <html>
   <body>
-
     <h1>Toto je moja webstránka</h1>
     <p>Do ktorej je vložená mapa knižníc tak, že ukazuje na konkrétnu knižnicu</p>
    
