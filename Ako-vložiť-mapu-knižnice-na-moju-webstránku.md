@@ -44,7 +44,10 @@ Screenshot ktorý je hore na tejto stránke ma nasledovný HTML kód:
   <h1>Toto je moja webstránka</h1>
   <p>Do ktorej je vložená mapa knižníc tak, že ukazuje na konkrétnu knižnicu</p>
 
-  <iframe src="http://localhost/embed/w60803917" height="350" width="400" style="border: 0">
+  <iframe src="https://mapakniznic.sk/embed/n4350948595#miestna-kniznica-vajnory" 
+          height="350" 
+          width="400" 
+          style="border: 0">
   </iframe>
 </html>
 ```
