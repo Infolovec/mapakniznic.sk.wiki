@@ -25,7 +25,9 @@ https://mapakniznic.sk/embed/n4350948595#miestna-kniznica-vajnory
 Takto upravenú URL adresu použite v iframe elemente v HTML kóde vašej webstránky:
 
 ```html
-<iframe src="https://mapakniznic.sk/embed/n4350948595#miestna-kniznica-vajnory" height="350" width="400">
+<iframe src="https://mapakniznic.sk/embed/n4350948595#miestna-kniznica-vajnory" 
+        height="350" 
+        width="400">
 </iframe>
 ```
 
