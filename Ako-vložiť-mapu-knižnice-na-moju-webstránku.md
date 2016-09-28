@@ -34,7 +34,7 @@ Takto upravenú URL adresu použite v iframe elemente v HTML kóde vašej webstr
 ***
 
 
-Screenshot na ktorý je hore na tejto stránke ma nasledovný HTML kód:
+Screenshot ktorý je hore na tejto stránke ma nasledovný HTML kód:
 
 ```html
 <html>
