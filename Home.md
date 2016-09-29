@@ -4,7 +4,7 @@
 
 #### Iné
 
-* [Prezentácia projektu na Knihovníckom barcampe](https://docs.google.com/presentation/d/1q1_-oO4CYk9oOiiradNDg7N_PTvQsu5IBvYecq80C78/edit?usp=sharing)
+* [Prezentácia projektu na Knihovníckom barcampe (29.9.2016)](https://docs.google.com/presentation/d/1q1_-oO4CYk9oOiiradNDg7N_PTvQsu5IBvYecq80C78/edit?usp=sharing)
 
 #### Technické odkazy
 
