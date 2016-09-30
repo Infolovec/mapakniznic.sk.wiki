@@ -54,6 +54,6 @@ Dôvod pre zmenu (changeset comment) je dobré vyplniť v angličtine, ale môž
 
 #### 7. Vaše zmeny sú uložené
 
-Vaše zmeny sa na portáli mapakniznic.sk prejavia do 10 až 20 minút. Ak sa vaša zmena na portáli mapakniznic.sk neprejaví, dajte nám vedieť na `info@mapakniznic.sk`.
+Vaše zmeny sa na portáli mapakniznic.sk prejavia najneskôr do 30 minút (obvykle 10 minút). Ak sa vaša zmena na portáli mapakniznic.sk neprejaví, dajte nám vedieť na `info@mapakniznic.sk`.
 
 Ak si na vyššie uvedený postup netrúfate, môžete nám namiesto toho poslať informácie o požadovanej zmene na email `info@mapakniznic.sk`.
