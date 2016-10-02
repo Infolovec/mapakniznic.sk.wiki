@@ -34,6 +34,8 @@ V našom prípade opravíme preklep v názve knižnice.
 
 **Pokiaľ chcete zadať, že knižnica bude v určitý deň zatvorená, pozrite si [tento návod](https://github.com/Infolovec/mapakniznic.sk/wiki/Ako-zada%C5%A5,-%C5%BEe-kni%C5%BEnica-je-v-konkr%C3%A9tny-de%C5%88-zatvoren%C3%A1).**
 
+Pri zadávaní otváracích hodín dodržiavajte [správny formát](https://wiki.openstreetmap.org/wiki/Key:opening_hours#Examples), inak ikonka knižnice nebude na mapakniznic.sk farebne indikovať či je otvorené, alebo zatvorené.
+
 <img width="500" alt="04" src="https://cloud.githubusercontent.com/assets/225506/18056814/bb0bcfa6-6e0d-11e6-92c1-9951babeb267.png">
 
 ***
