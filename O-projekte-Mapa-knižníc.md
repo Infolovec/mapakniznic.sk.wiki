@@ -9,4 +9,4 @@ Vaše postrehy a otázky nám posielajte na email `info@mapakniznic.sk`
 Spoločnosti [WebSupport](https://www.websupport.sk/?gclid=CNm6hMil684CFQu3GwodLFwA5Q) ďakujeme za podporu a free hosting [mapakniznic.sk](http://mapakniznic.sk)
 ***
 
-<sup>Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [WTFPL](http://www.wtfpl.net/). Ikony preberáme z [ionicons](http://ionicons.com/) a [flaticon.com](http://www.flaticon.com/).</sup>
+<sup>Zdrojové kódy webovej aplikácie mapakniznic.sk sú voľne dostupné [na githube](https://github.com/Infolovec/mapakniznic.sk) pod licenciou [MIT](https://opensource.org/licenses/MIT). Ikony preberáme z [ionicons](http://ionicons.com/) a [flaticon.com](http://www.flaticon.com/).</sup>
