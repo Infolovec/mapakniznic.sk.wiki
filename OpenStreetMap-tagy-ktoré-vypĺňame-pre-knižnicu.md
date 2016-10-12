@@ -25,3 +25,6 @@ Nepovinné, ale dobré uviesť:
 * tag: [`contact:facebook`](https://wiki.openstreetmap.org/wiki/Key:contact:facebook), hodnota: URL adresa facebook stránky knižnice
 * tag: [`contact:google_plus`](https://wiki.openstreetmap.org/wiki/Key:contact:google_plus), hodnota: URL adresa Google+ stránky knižnice
 * tag: [`contact:twitter`](https://wiki.openstreetmap.org/wiki/Key:contact:twitter), hodnota: URL adresa Twitter stránky knižnice
+
+Iné:
+* typ knižnice v OpenStreetMap nevypĺňame, pretože nemá taký tag. Túto informáciu si držíme [v zozname na mapakniznic.sk](https://github.com/Infolovec/mapakniznic.sk/blob/master/data/libraries.txt)
