@@ -11,9 +11,9 @@ Povinné tagy:
 
 Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
 * tag: [`addr:street`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: názov ulice, napr. `Námestie J.C.Hronského`
-* tag: [`addr:housenumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: orientačné číslo domu, napr. `5`
-* tag: [`addr:streetnumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: súpisné a orientačné číslo domu, napr. `5/30`
- * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:housenumber`
+* tag: [`addr:streetnumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: orientačné číslo domu, napr. `5`
+* tag: [`addr:housenumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: súpisné a orientačné číslo domu, napr. `5/30`
+ * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:streetnumber`
 
 Nepovinné, ale dobré uviesť:
 * tag: [`opening_hours`](https://wiki.openstreetmap.org/wiki/Key:opening_hours), hodnota: otváracie hodiny knižnice podľa [tohto formátu](https://wiki.openstreetmap.org/wiki/Key:opening%20hours?uselang=en-US#Values)
