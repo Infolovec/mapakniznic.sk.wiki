@@ -4,7 +4,7 @@ Tagy nájdete v editore iD naľavo (All tags):
 
 Povinné tagy:
 * tag: [`amenity`](https://wiki.openstreetmap.org/wiki/Key:amenity) 
- * pre knižnice a letné čitárne hodnota: [`library`](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary)
+ * pre knižnice, letné čitárne a biblioboxy hodnota: [`library`](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary)
  * pre knižné búdky hodnota: [`public_bookcase`](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dpublic_bookcase)
 * tag: [`name`](https://wiki.openstreetmap.org/wiki/Key:name), hodnota: názov knižnice,  napr. `Slovenská národná knižnica`
 * tag: [`addr:city`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: mesto/obec v ktorej sa knižnica nachádza, napr. `Martin`
