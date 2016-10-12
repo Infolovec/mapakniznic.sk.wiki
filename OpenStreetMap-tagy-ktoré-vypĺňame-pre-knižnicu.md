@@ -12,7 +12,7 @@ Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
  * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:housenumber`
 
 Nepovinné:
-* tag: [`addr:postcode`](addr:postcode), hodnota: PSČ
+* tag: [`addr:postcode`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: PSČ
 * tag: [`website`](https://wiki.openstreetmap.org/wiki/Key:website), hodnota: URL adresa stránka knižnice
 * tag: [`contact:email`](https://wiki.openstreetmap.org/wiki/Key:contact), hodnota: emailová adresa knižnice
 * tag: [`contact:facebook`](https://wiki.openstreetmap.org/wiki/Key:contact:facebook), hodnota: URL adresa facebook stránky knižnice
