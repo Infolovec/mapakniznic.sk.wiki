@@ -1,5 +1,9 @@
+Tagy nájdete v editore iD na tomto mieste:
+
+<img width="500 alt="screen shot 2016-10-12 at 16 03 04" src="https://cloud.githubusercontent.com/assets/225506/19313061/72cc727c-9095-11e6-84b0-ad69432996c2.png">
+
 Povinné tagy:
-* tag: [`amenity`](https://wiki.openstreetmap.org/wiki/Key:amenity)
+* tag: [`amenity`](https://wiki.openstreetmap.org/wiki/Key:amenity) 
  * pre knižnice a letné čitárne hodnota: [`library`](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary)
  * pre knižné búdky hodnota: [`public_bookcase`](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dpublic_bookcase)
 * tag: [`name`](https://wiki.openstreetmap.org/wiki/Key:name), hodnota: názov knižnice,  napr. `Slovenská národná knižnica`
@@ -20,6 +24,7 @@ Nepovinné, ale dobré uviesť:
 * tag: [`contact:facebook`](https://wiki.openstreetmap.org/wiki/Key:contact:facebook), hodnota: URL adresa facebook stránky knižnice
 * tag: [`contact:google_plus`](https://wiki.openstreetmap.org/wiki/Key:contact:google_plus), hodnota: URL adresa Google+ stránky knižnice
 * tag: [`contact:twitter`](https://wiki.openstreetmap.org/wiki/Key:contact:twitter), hodnota: URL adresa Twitter stránky knižnice
+
 
 ### Ako zadať, že knižnica je v konkrétny deň zatvorená
 
