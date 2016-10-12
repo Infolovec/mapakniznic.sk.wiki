@@ -1,6 +1,6 @@
 Tagy nájdete v editore iD na tomto mieste:
 
-<img width="500 alt="screen shot 2016-10-12 at 16 03 04" src="https://cloud.githubusercontent.com/assets/225506/19313061/72cc727c-9095-11e6-84b0-ad69432996c2.png">
+<img width="500" alt="screen shot 2016-10-12 at 16 03 04" src="https://cloud.githubusercontent.com/assets/225506/19313379/833c244e-9096-11e6-80a3-c544f8d2eb5c.png">
 
 Povinné tagy:
 * tag: [`amenity`](https://wiki.openstreetmap.org/wiki/Key:amenity) 
