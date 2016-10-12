@@ -1,0 +1,12 @@
+Povinné tagy:
+* tag: `amenity`
+ * pre knižnice a letné čitárne hodnota: `library`
+ * pre knižné búdky hodnota: `public_bookcase`
+* tag: `name`, hodnota: názov knižnice,  napr. `Slovenská národná knižnica`
+* tag: `addr:city`, hodnota: mesto/obec v ktorej sa knižnica nachádza, napr. `Martin`
+
+Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
+* tag: `addr:street`, hodnota: názov ulice, napr. `Námestie J.C.Hronského`
+* tag: `addr:housenumber`, hodnota: orientačné číslo domu, napr. `5`
+* tag: `addr:streetnumber`, hodnota: súpisné a orientačné číslo domu, napr. `5/30`
+ * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:housenumber`
