@@ -11,7 +11,9 @@ Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
 * tag: [`addr:streetnumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: súpisné a orientačné číslo domu, napr. `5/30`
  * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:housenumber`
 
-Nepovinné:
+Nepovinné, ale dobré uviesť:
+* tag: [`opening_hours`](https://wiki.openstreetmap.org/wiki/Key:opening_hours), hodnota: otváracie hodiny knižnice podľa [tohto formátu](https://wiki.openstreetmap.org/wiki/Key:opening%20hours?uselang=en-US#Values)
+ * napríklad: `Mo 08:00-14:45; Tu-Fr 9:00-19:30; Sa 08:00-14:45`
 * tag: [`addr:postcode`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: PSČ
 * tag: [`website`](https://wiki.openstreetmap.org/wiki/Key:website), hodnota: URL adresa stránka knižnice
 * tag: [`contact:email`](https://wiki.openstreetmap.org/wiki/Key:contact), hodnota: emailová adresa knižnice
