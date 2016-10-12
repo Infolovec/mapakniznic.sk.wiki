@@ -10,3 +10,11 @@ Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
 * tag: `addr:housenumber`, hodnota: orientačné číslo domu, napr. `5`
 * tag: `addr:streetnumber`, hodnota: súpisné a orientačné číslo domu, napr. `5/30`
  * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:housenumber`
+
+Nepovinné:
+* tag: `addr:postcode`, hodnota: PSČ
+* tag: `website`, hodnota: URL adresa stránka knižnice
+* tag: `contact:email`, hodnota: emailová adresa knižnice
+* tag: `contact:facebook`, hodnota: URL adresa facebook stránky knižnice
+* tag: `contact:google_plus`, hodnota: URL adresa Google+ stránky knižnice
+* tag: `contact:twitter`, hodnota: URL adresa Twitter stránky knižnice
