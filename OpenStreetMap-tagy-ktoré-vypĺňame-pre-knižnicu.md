@@ -18,7 +18,7 @@ Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
 Nepovinné, ale dobré uviesť:
 * tag: [`opening_hours`](https://wiki.openstreetmap.org/wiki/Key:opening_hours), hodnota: otváracie hodiny knižnice podľa [tohto formátu](https://wiki.openstreetmap.org/wiki/Key:opening%20hours?uselang=en-US#Values)
  * napríklad: `Mo 08:00-14:45; Tu-Fr 9:00-19:30; Sa 08:00-14:45`
- * Ak chcete zadať, že knižnica je v konkrétny deň zatvorená, na koniec aktuálnych otváracích hodín, napr `Mo-Th 09:00-19:00;, pridajte dátum kedy má byť zatvorené takýmto spôsobom: `Mo-Th 09:00-19:00; Oct 18 off`
+ * Ak chcete zadať, že knižnica je v konkrétny deň zatvorená, na koniec aktuálnych otváracích hodín, napr `Mo-Th 09:00-19:00;`, pridajte dátum kedy má byť zatvorené takýmto spôsobom: `Mo-Th 09:00-19:00; Oct 18 off`
 * tag: [`addr:postcode`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: PSČ
 * tag: [`website`](https://wiki.openstreetmap.org/wiki/Key:website), hodnota: URL adresa stránka knižnice
 * tag: [`contact:email`](https://wiki.openstreetmap.org/wiki/Key:contact), hodnota: emailová adresa knižnice
