@@ -12,7 +12,7 @@ Povinné tagy:
 Povinné pre knižnice, nepovinné pre knižné búdky a biblioboxy:
 * tag: [`addr:street`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: názov ulice, napr. `Námestie J.C.Hronského`
 * tag: [`addr:streetnumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: orientačné číslo domu, napr. `5`
-* tag: [`addr:housenumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: súpisné a orientačné číslo domu, napr. `5/30`
+* tag: [`addr:housenumber`](https://wiki.openstreetmap.org/wiki/Key:addr), hodnota: súpisné a orientačné číslo domu, napr. `2200/5`
  * ak nie je známe súpisné číslo, použijeme rovnakú hodnotu ako v `addr:streetnumber`
 
 Nepovinné, ale dobré uviesť:
