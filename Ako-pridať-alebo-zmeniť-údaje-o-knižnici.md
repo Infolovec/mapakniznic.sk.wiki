@@ -32,6 +32,7 @@ Ak ešte nemáte vytvorené konto na portáli openstreetmap.org, najprv sa vám 
 
 V našom prípade opravíme preklep v názve knižnice. 
 
+[Tu je zoznam OpenStreetMap tagov ktoré ma zmysel pri knižnici vypĺňať](https://github.com/Infolovec/mapakniznic.sk/wiki/OpenStreetMap-tagy-ktor%C3%A9-vyp%C4%BA%C5%88ame-pre-kni%C5%BEnicu).
 
 Ak chcete pridať alebo zmeniť otváracie hodiny:
 * Pri zadávaní otváracích hodín dodržiavajte [správny formát](https://wiki.openstreetmap.org/wiki/Key:opening_hours#Examples), inak ikonka knižnice nebude na mapakniznic.sk farebne indikovať či je otvorené, alebo zatvorené.
