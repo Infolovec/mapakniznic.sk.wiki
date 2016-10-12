@@ -1,4 +1,4 @@
-Tagy nájdete v editore iD na tomto mieste:
+Tagy nájdete v editore iD naľavo (All tags):
 
 <img width="500" alt="screen shot 2016-10-12 at 16 03 04" src="https://cloud.githubusercontent.com/assets/225506/19313379/833c244e-9096-11e6-80a3-c544f8d2eb5c.png">
 
