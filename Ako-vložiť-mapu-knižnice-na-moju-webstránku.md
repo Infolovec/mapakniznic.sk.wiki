@@ -2,6 +2,8 @@ Tento návod je určený pre tých ktorý chcú dosiahnuť niečo nasledovné:
 
 <img width="500" alt="screen shot 2016-09-28 at 17 38 34" src="https://cloud.githubusercontent.com/assets/225506/18920673/6957aa0c-85a2-11e6-9c0a-7c5326bc0a6a.png">
 
+Túto funkcionalitu využíva napríklad [knižnica ÚĽUV](http://kniznicauluv.sk/index.php?option=com_content&view=article&id=252&Itemid=101) alebo [CREPČ](http://cms.crepc.sk/kontakty.aspx).
+
 ### Postup:
 
 #### Krok 1. 
